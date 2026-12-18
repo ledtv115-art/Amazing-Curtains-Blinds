@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --sage: #34443c;
+  --sage-deep: #27342e;
+  --champagne: #c6ad86;
+  --champagne-light: #dfd0b8;
+  --ivory: #f4efe6;
+  --ivory-soft: #faf7f2;
+  --taupe: #a69a89;
+  --charcoal: #302f2b;
+  --whatsapp: #25d366;
+}
+
+@theme inline {
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-champagne: var(--champagne);
+  --color-champagne-light: var(--champagne-light);
+  --color-ivory: var(--ivory);
+  --color-ivory-soft: var(--ivory-soft);
+  --color-taupe: var(--taupe);
+  --color-charcoal: var(--charcoal);
+
+  --font-heading: var(--font-cormorant), Georgia, serif;
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+  --font-nav: var(--font-montserrat), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #c6ad86;
+  color: #302f2b;
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4efe6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a69a89;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #34443c;
+}
